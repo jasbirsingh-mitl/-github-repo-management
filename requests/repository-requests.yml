@@ -16,3 +16,9 @@ repositories:
     service: validation
     description: Temporary repository for validating GitHub repository lifecycle automation workflows including archive, unarchive, and deletion.
     visibility: private
+
+  - product: lille
+    purpose: yolo-architecture
+    service: training scripts
+    description: Internal platform for training dataset preparation, and model training using user-provided training scripts and model parameters.
+    visibility: private
