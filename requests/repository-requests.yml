@@ -22,3 +22,9 @@ repositories:
     service: training scripts
     description: Internal platform for training dataset preparation, and model training using user-provided training scripts and model parameters.
     visibility: private
+
+  - product: MATE
+    purpose: master-holder
+    service: inspection-and-count
+    description: Detect and localize the master holder assembly from the input image for inspection.
+    visibility: private
